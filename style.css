@@ -5,7 +5,7 @@ html {
 
 * {
     box-sizing: border-box;
-    background-color: hsl(0, 0%, 100%);
+    background-color: #F7F3EC;
 }
 
 em { font-style: italic; }
@@ -37,7 +37,7 @@ body {
         & p:nth-of-type(6) { animation-delay: 1.2s; }
     }
     & a {
-        color: #009DDC; 
+        color: #FF1493; 
         text-decoration: none;
         &:hover {
             text-decoration: underline;
