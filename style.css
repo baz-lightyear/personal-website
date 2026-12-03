@@ -106,3 +106,13 @@ footer {
       width: 100%;
   }
 }
+/* Phones: stack the nav links one per line, without the dot separators */
+@media (max-width: 600px) {
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: .35rem;
+    }
+    .nav-links .sep { display: none; }
+}
