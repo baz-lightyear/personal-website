@@ -43,14 +43,17 @@ body {
             text-decoration: underline;
         }
         &.wiggle {
-            display: inline-block;
-            text-decoration: underline;
+            display: inline;
+            text-decoration: none;
+        }
+        & .wiggle-word {
+            white-space: nowrap;
         }   
-        &.wiggle span {
+        &.wiggle .wiggle-word > span {
             display: inline-block;
             will-change: transform;
         }
-        &.wiggle:hover span {
+        &.wiggle:hover .wiggle-word > span {
             animation: snake 400ms ease-in-out infinite;
             animation-delay: calc(var(--i) * 45ms);
         }
